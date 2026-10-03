@@ -6,7 +6,7 @@ function CentralOperacoes() {
       <h1>Le Cookí</h1>
 
       <div>
-        <h2>Central de Operaçõ</h2>
+        <h2>Central de Operações</h2>
         <p>Veja como está a operação da Le Cookí hoje.</p>
       </div>
 
