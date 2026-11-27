@@ -16,13 +16,15 @@ function Pedidos() {
             {formularioAberto && (
                 <div className="formulario-pedido">
                     <h2>Novo Pedido</h2>
+                    <div className= "campo-formulario">
                     <label>Tipo de Cliente</label>
-
+                    
                     <select>
                         <option value="">Selecione </option>
                         <option value="cliente-final">Cliente Final</option>
                         <option value="revendedor">Revendedor</option>
                     </select>
+                    </div>
                 </div>
             )}
         </div>

@@ -29,3 +29,14 @@
     color: var(--roxo-escuro);
     font-size: 22px;
 }
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 16px;
+}
+.campo-formulario label {
+    display:block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
