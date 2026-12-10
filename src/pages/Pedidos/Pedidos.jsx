@@ -4,6 +4,8 @@ function Pedidos() {
     const [formularioAberto, setFormularioAberto] = useState(false);
     const [tipoCliente, setTipoCliente] = useState("");
     const [cliente, setCliente] = useState("");
+    const [produto, setProduto] = useState("");
+    const [quantidade, setQuantidade] = useState(1);
     return (
         <div className="pedidos-page">
             <div className="pedidos-header">
@@ -54,6 +56,25 @@ function Pedidos() {
 
                         </select>
                     </div>
+                    <div className="campo-formulario">
+                        <label>Produto</label>
+                        <select>
+                            <option value="">Selecione o produto</option>
+                            <option value="1">Cookie Tradicional</option>
+                            <option value="2">Cookie Caramelo Salgado</option>
+                            <option value="3">Cookie Nutella</option>
+                        </select>
+                    </div>
+                    <div className="campo-formulario">
+                        <label>Quantidade</label>
+                        <input
+                            type="number"
+                            min="1"
+                            value={quantidade}
+                            onChange={(e) => setQuantidade(Number(e.target.value))}
+                        />
+                    </div>
+
                 </div>
             )}
         </div>

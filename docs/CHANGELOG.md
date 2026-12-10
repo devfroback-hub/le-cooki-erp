@@ -44,3 +44,21 @@ e correções realizadas no sistema de gestão Le Cookí.
 - Preço conforme o tipo de cliente.
 - Cálculo automático do valor do pedido.
 - Registro e armazenamento dos pedidos.
+## 10/12/2026
+
+### Funcionalidades desenvolvidas
+- Inclusão do campo Produto no formulário de pedidos.
+- Inclusão de produtos fictícios para testes.
+- Inclusão do campo Quantidade.
+
+### Decisões de planejamento
+- Reorganizar o formulário utilizando CSS Grid.
+- Melhorar a experiência do usuário (UX).
+- Organizar clientes por categoria.
+- Desenvolver uma calculadora de precificação.
+- Estudar integrações com iFood, 99Food e Goomer.
+
+### Próxima etapa
+- Reestruturação visual do formulário de pedidos.
+- Validação dos campos Produto e Quantidade.
+- Implementação dos preços e cálculos automáticos.
